@@ -1,5 +1,3 @@
-# Connection
-
 **Objectif :**
 
 Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se connecter, de récupérer un mot de passe perdu...
