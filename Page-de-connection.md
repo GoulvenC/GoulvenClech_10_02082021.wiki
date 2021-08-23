@@ -78,4 +78,4 @@ Alors je vois sur mon écrans que mon changement de mot de passe a bien été pr
 
 ## Diagramme cas d'usage
 
-![](assets/usage.drawio.png)
+![](assets/connection-usage.drawio.png)
