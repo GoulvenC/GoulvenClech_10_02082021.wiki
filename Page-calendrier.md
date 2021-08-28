@@ -46,21 +46,21 @@ Quand je remplis les champs obligatoires du formulaire et que je clique sur le b
 
 Alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue
 
-### En tant qu'utilisateur, je veux créer un événement personnel : 
+### En tant qu'enseignant, je veux inviter des personnes à un événement : 
 
 Etant sur la modale création d'événement
 
-Quand je remplis les champs obligatoires du formulaire et que je clique sur le bouton de confirmation
+Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants des étudiants à inviter dans le champ "Invitations", et que je clique sur le bouton de confirmation
 
-Alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue
+Alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue avec les invités
 
 ### En tant qu'utilisateur, je veux supprimer un événement : 
 
 Etant sur la page calendrier
 
-Quand je remplis les champs obligatoires du formulaire et que je clique sur le bouton de confirmation
+Quand je clique sur l'incone poubelle d'un événement et que je confirme 
 
-Alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue
+Alors je suis de retour sur le calendrier, et l'événement a disparu
 
 ## Diagramme cas d'usage
 
