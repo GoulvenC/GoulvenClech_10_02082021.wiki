@@ -11,6 +11,7 @@ J'ai également réalisé avec [Figma](https://www.figma.com/) une première éb
 - Pages de l'application : [Connection](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-de-connection) | [Tableau de bord](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) | [Tâches](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) | [Chat](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) | [Calendrier](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord)
 
 **Liens utiles :**
+- [Répo Github](https://github.com/GoulvenC/GoulvenClech_10_02082021)
 - [Maquette de l'application](https://www.figma.com/file/dAm7MhasgXrfUIHmcs5rCQ/Learn%40Home) 
 - [Kanban du projet](https://github.com/GoulvenC/GoulvenClech_10_02082021/projects/1)
 
